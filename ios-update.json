@@ -2,7 +2,7 @@
   "version": "1.3.20",
   "title": "河小东 iOS 1.3.20",
   "notes": "河小东 iOS 1.3.20（未签名 IPA，自签安装）\n\n【新增】首次启动欢迎引导（对齐 Android WelcomeScreen）\n- 五步流程：欢迎 → 连接教务账户（学号密码登录并同步课表）→ 校园服务介绍 → 偏好设置（深浅模式 / 显示周末 / 第一周周一 / 学期周数 / 上课时间）→ 完成\n- 顶栏进度条 1/4～4/4，可回跳已走过的步骤，也可「暂时跳过」\n- 之后可在「我的 → 新手引导」或登录页「欢迎与初次设置」随时重看；已登录的老用户升级后不会被强制走引导\n\n【新增】远程公告弹窗（对齐 Android NoticeDialog / NoticeCenter）\n- 启动及每次回前台拉取公告清单，30 分钟节流，同一条公告只弹一次\n- 极简弹窗：标题 + 正文 + 一个按钮（默认「知道了」，可配跳转链接）\n- 支持按 audience / minVersionCode / maxVersionCode / expireAt 过滤\n- iOS 公告源配在公开仓库 stcwan666/hbou-android 的 ios-notice.json（多反代回退），文件不存在时静默不弹；需要发公告时往仓库放这个 JSON 即可\n\n【本版已包含】应用内检查更新（我的 → 检查更新、启动静默检查弹窗）、快递运单号查询 + 顺丰尾号补查 + 跟踪、学习通待办与原生作业作答与提交、学业统计、座位预约、好友课表、浣熊洗衣、京东/顺丰账号同步、首页「作业」快捷入口等\n\n说明：U净、电费、空教室按需求未做；外卖柜暂未移植；iOS 不能读短信验证码、不能像 Android 那样应用内自动安装更新。",
-  "url": "https://github.com/stcwan666/hbou-android/releases/download/ios-v1.3.20/SchedR-unsigned-1.3.20.ipa",
+  "url": "https://github.com/stcwan666/hbou-android/releases/download/ios-v1.3.20/HBOUCampus-1.3.20-community-ios.ipa",
   "page": "https://github.com/stcwan666/hbou-android/releases/tag/ios-v1.3.20",
   "build": 15
 }
