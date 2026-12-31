@@ -1,8 +1,8 @@
 {
-  "version": "1.3.21",
-  "title": "河小东 iOS 1.3.21",
-  "notes": "1. 修复学习通网页/密码登录后点同步仍提示「还没登录成功」（接口请求没带 Cookie） 2. 修复拼多多身份码条码显示成细长竖条、扫不出来的问题 3. 身份码有效期跨天时显示具体日期",
-  "url": "https://github.com/stcwan666/hbou-android/releases/download/ios-v1.3.21/HBOUCampus-1.3.21-community-ios.ipa",
-  "page": "https://github.com/stcwan666/hbou-android/releases/tag/ios-v1.3.21",
-  "build": 17
+  "version": "1.3.54",
+  "title": "河小东 iOS 1.3.54",
+  "notes": "1. 新增「到梦空间」：账号密码登录、本校/我的活动浏览搜索筛选、活动详情与手动报名、第二课堂积分、我的消息、新消息后台提醒与通知跳转\n2. 新增 3D 校园地图：离线加载校园三维模型，支持「我的位置」定位与指南针朝向（经纬度只在本机换算，不保存不上传）\n3. 新增 2027 新年祝福弹窗与零点本地通知\n4. 好友课表改为强智教务账号抓取，密码存钥匙串\n5. 座位预约网页支持摄像头权限与微信扫码回传；课表页新增「同步教务」按钮；身份码长号码自适应字号\n6. 快捷入口默认补上「到梦空间」「校园地图」（老用户升级自动补一次，可自行移除）",
+  "url": "https://github.com/stcwan666/hbou-android/releases/download/ios-v1.3.54/HBOUCampus-1.3.54-community-ios.ipa",
+  "page": "https://github.com/stcwan666/hbou-android/releases/tag/ios-v1.3.54",
+  "build": 21
 }
